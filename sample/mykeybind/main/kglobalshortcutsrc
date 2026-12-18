@@ -1,0 +1,323 @@
+[ActivityManager]
+_k_friendly_name=Activity Manager
+switch-to-activity-617a3675-eaf7-4c80-88e7-d5ebf62c2fd2=none,none,Switch to activity "Default"
+
+[KDE Keyboard Layout Switcher]
+Switch to Last-Used Keyboard Layout=Meta+Alt+L,Meta+Alt+L,
+Switch to Next Keyboard Layout=none,Meta+Alt+K,Switch to Next Keyboard Layout
+_k_friendly_name=Keyboard layout switcher
+
+[kaccess]
+Toggle Screen Reader On and Off=Meta+Alt+S\tMeta+Ctrl+Return,Meta+Alt+S,Toggle Screen Reader On and Off
+_k_friendly_name=Accessibility
+
+[kcm_touchpad]
+Disable Touchpad=Touchpad Off,Touchpad Off,
+Enable Touchpad=Touchpad On,Touchpad On,
+Toggle Touchpad=Touchpad Toggle\tMeta+Ctrl+Touchpad Toggle\tMeta+Ctrl+Zenkaku Hankaku,Touchpad Toggle\tTouchpad Toggle\tMeta+Ctrl+Touchpad Toggle\tMeta+Ctrl+Zenkaku Hankaku,
+_k_friendly_name=Touchpad
+
+[kmix]
+_k_friendly_name=Audio volume
+decrease_microphone_volume=Microphone Volume Down,Microphone Volume Down,Decrease microphone volume
+decrease_volume=Volume Down,Volume Down,Decrease volume
+decrease_volume_small=Shift+Volume Down,Shift+Volume Down,Decrease volume by 1%
+increase_microphone_volume=Microphone Volume Up,Microphone Volume Up,Increase microphone volume
+increase_volume=Volume Up,Volume Up,Increase volume
+increase_volume_small=Shift+Volume Up,Shift+Volume Up,Increase volume by 1%
+mic_mute=Microphone Mute\tMeta+Volume Mute\tMeta+Alt+K,Microphone Mute\tMeta+Volume Mute,Mute microphone
+mute=Volume Mute,Volume Mute,Mute
+
+[ksmserver]
+Halt Without Confirmation=none,,Shut Down Without Confirmation
+Lock Session=Meta+L\tScreensaver,Meta+L\tScreensaver,Lock Session
+Log Out=none,Ctrl+Alt+Del,Show Logout Screen
+Log Out Without Confirmation=none,,Log Out Without Confirmation
+LogOut=none,,Log Out
+Reboot=none,,Reboot
+Reboot Without Confirmation=none,,Reboot Without Confirmation
+Shut Down=none,,Shut Down
+_k_friendly_name=Session Management
+
+[kwin]
+Activate Window Demanding Attention=Meta+Ctrl+A,Meta+Ctrl+A,Activate window demanding attention
+Cycle Overview=none,none,Cycle through overview and grid view
+Cycle Overview Opposite=none,none,Cycle through grid view and overview
+Decrease Opacity=none,,Decrease Opacity of Active Window by 5%
+Edit Tiles=none,Meta+T,Toggle tiles editor
+Expose=Ctrl+F9,Ctrl+F9,Toggle present Windows (Current desktop)
+ExposeAll=Ctrl+F10\tLaunch (C),Ctrl+F10\tLaunch (C),Toggle present Windows (All desktops)
+ExposeClass=Ctrl+F7,Ctrl+F7,Toggle present Windows (Window class)
+ExposeClassCurrentDesktop=none,none,Toggle Present Windows (Window class on current desktop)
+Grid View=none,Meta+G,Toggle grid view
+Increase Opacity=none,,Increase Opacity of Active Window by 5%
+Kill Window=Meta+Ctrl+Esc,Meta+Ctrl+Esc,Kill window
+Move Tablet to Next Output=none,none,Move the tablet to the next output
+MoveMouseToCenter=Meta+F6,Meta+F6,Move mouse to centre
+MoveMouseToFocus=Meta+F5,Meta+F5,Move mouse to focus
+MoveZoomDown=none,none,Move zoomed area downwards
+MoveZoomLeft=none,none,Move zoomed area to left
+MoveZoomRight=none,none,Move zoomed area to right
+MoveZoomUp=none,none,Move zoomed area upwards
+Overview=Meta+Tab,Meta+W,Toggle overview
+Setup Window Shortcut=none,,Setup window shortcut
+Show Desktop=none,Meta+D,Peek at desktop
+Switch One Desktop Down=Meta+Ctrl+Down,Meta+Ctrl+Down,Switch one desktop down
+Switch One Desktop Up=Meta+Ctrl+Up,Meta+Ctrl+Up,Switch one desktop up
+Switch One Desktop to the Left=Meta+Ctrl+Left,Meta+Ctrl+Left,Switch one desktop to the left
+Switch One Desktop to the Right=Meta+Ctrl+Right,Meta+Ctrl+Right,Switch one desktop to the right
+Switch Window Down=none,Meta+Alt+Down,Switch to window below
+Switch Window Left=Meta+Alt+Left,Meta+Alt+Left,Switch to window to the left
+Switch Window Right=Meta+Alt+Right,Meta+Alt+Right,Switch to window to the right
+Switch Window Up=none,Meta+Alt+Up,Switch to window above
+Switch to Desktop 1=none,Ctrl+F1,Switch to desktop 1
+Switch to Desktop 10=none,,Switch to desktop 10
+Switch to Desktop 11=none,,Switch to desktop 11
+Switch to Desktop 12=none,,Switch to desktop 12
+Switch to Desktop 13=none,,Switch to desktop 13
+Switch to Desktop 14=none,,Switch to desktop 14
+Switch to Desktop 15=none,,Switch to desktop 15
+Switch to Desktop 16=none,,Switch to desktop 16
+Switch to Desktop 17=none,,Switch to desktop 17
+Switch to Desktop 18=none,,Switch to desktop 18
+Switch to Desktop 19=none,,Switch to desktop 19
+Switch to Desktop 2=none,Ctrl+F2,Switch to desktop 2
+Switch to Desktop 20=none,,Switch to desktop 20
+Switch to Desktop 3=none,Ctrl+F3,Switch to desktop 3
+Switch to Desktop 4=none,Ctrl+F4,Switch to desktop 4
+Switch to Desktop 5=none,,Switch to desktop 5
+Switch to Desktop 6=none,,Switch to desktop 6
+Switch to Desktop 7=none,,Switch to desktop 7
+Switch to Desktop 8=none,,Switch to desktop 8
+Switch to Desktop 9=none,,Switch to desktop 9
+Switch to Next Desktop=none,,Switch to next desktop
+Switch to Next Screen=none,,Switch to next screen
+Switch to Previous Desktop=none,,Switch to previous desktop
+Switch to Previous Screen=none,,Switch to previous screen
+Switch to Screen 0=none,,Switch to screen 0
+Switch to Screen 1=none,,Switch to screen 1
+Switch to Screen 2=none,,Switch to screen 2
+Switch to Screen 3=none,,Switch to screen 3
+Switch to Screen 4=none,,Switch to screen 4
+Switch to Screen 5=none,,Switch to screen 5
+Switch to Screen 6=none,,Switch to screen 6
+Switch to Screen 7=none,,Switch to screen 7
+Switch to Screen Above=none,,Switch to screen above
+Switch to Screen Below=none,,Switch to screen below
+Switch to Screen to the Left=none,,Switch to screen to the left
+Switch to Screen to the Right=none,,Switch to screen to the right
+Toggle Night Color=none,none,Suspend/Resume night light
+Toggle Window Raise/Lower=none,,Toggle window Raise/Lower
+Walk Through Windows=Meta+S,Alt+Tab,Walk through Windows
+Walk Through Windows (Reverse)=Meta+A,Alt+Shift+Tab,Walk through Windows (Reverse)
+Walk Through Windows Alternative=none,,Walk through Windows alternative
+Walk Through Windows Alternative (Reverse)=none,,Walk through Windows alternative (Reverse)
+Walk Through Windows of Current Application=Alt+Tab,Alt+`,Walk through Windows of current application
+Walk Through Windows of Current Application (Reverse)=Alt+`,Alt+~,Walk Through Windows of Current Application (Reverse)
+Walk Through Windows of Current Application Alternative=none,,Walk Through Windows of Current Application Alternative
+Walk Through Windows of Current Application Alternative (Reverse)=none,,Walk Through Windows of Current Application Alternative (Reverse)
+Wild OS calendar=Meta+Alt+D,none,Open the calendar and notifications
+Wild OS close desktop=Meta+Ctrl+F4,none,Close the desktop in use
+Wild OS close window=Meta+Q\tAlt+F4,none,Close the window\\, or shut down from the desktop
+Wild OS maximise=Meta+Up,none,Maximise the window\\, or snap it up
+Wild OS minimise all=Meta+M,none,Minimise every window
+Wild OS minimise others=Meta+Home,none,Minimise every window but the one in use
+Wild OS new desktop=Meta+Ctrl+D,none,Add a desktop and go to it
+Wild OS next window of this app=Meta+`,none,Next window of the same app
+Wild OS notifications=Alt+Shift+N,none,Open notifications and the calendar
+Wild OS quick settings=Alt+Shift+M,none,Open quick settings
+Wild OS restore minimised=Meta+Shift+M,none,Bring back the minimised windows
+Wild OS restore or minimise=Meta+Down,none,Restore or minimise the window\\, or snap it down
+Wild OS screen saver=none,none,Start the screen saver
+Wild OS show desktop=Meta+D,Meta+D,Show the desktop (minimise every window)
+Wild OS snap layouts=Meta+Z,none,Show snap layouts for the active window
+Wild OS start menu=Meta+Space,none,Open the Start button's menu
+Wild OS stretch=Meta+Shift+Up,none,Stretch the window to the full height of the screen
+Wild OS tiling float=Meta+Esc,Meta+Shift+F,Take the window out of the layout\\, or put it back
+Wild OS tiling focus left=none,Meta+Alt+Left,Go to the window on the left in the layout
+Wild OS tiling focus right=none,Meta+Alt+Right,Go to the window on the right in the layout
+Wild OS tiling grow main=none,Meta+Ctrl+Shift+Right,Make the main part of the layout wider
+Wild OS tiling make main=Meta+Shift+Return,Meta+Shift+Return,Make the window the main one in the layout
+Wild OS tiling next layout=Meta+C,Meta+Shift+Space,Arrange the desktop in the next layout
+Wild OS tiling shrink main=none,Meta+Ctrl+Shift+Left,Make the main part of the layout narrower
+Wild OS unstretch=Meta+Shift+Down,none,Undo stretching the window\\, or minimise it
+Window Above Other Windows=none,,Keep window above others
+Window Below Other Windows=none,,Keep window below others
+Window Close=none,Alt+F4,Close window
+Window Custom Quick Tile Bottom=none,,Custom Quick Tile Window to the Bottom
+Window Custom Quick Tile Left=none,,Custom Quick Tile Window to the Left
+Window Custom Quick Tile Right=none,,Custom Quick Tile Window to the Right
+Window Custom Quick Tile Top=none,,Custom Quick Tile Window to the Top
+Window Fullscreen=none,,Make window fullscreen
+Window Grow Horizontal=none,,Expand window horizontally
+Window Grow Vertical=none,,Expand window vertically
+Window Lower=none,,Lower window
+Window Maximize=Meta+W\tMeta+PgUp,Meta+PgUp,Maximise window
+Window Maximize Horizontal=none,,Maximise window horizontally
+Window Maximize Vertical=none,,Maximise window vertically
+Window Minimize=Meta+X\tMeta+PgDown,Meta+PgDown,Minimise window
+Window Move=Meta+E,,Move window
+Window Move Center=none,,Move window to the centre
+Window No Border=none,,Toggle window titlebar and frame
+Window On All Desktops=none,,Keep window on all desktops
+Window One Desktop Down=Meta+Ctrl+Shift+Down,Meta+Ctrl+Shift+Down,Window one desktop down
+Window One Desktop Up=Meta+Ctrl+Shift+Up,Meta+Ctrl+Shift+Up,Window one desktop up
+Window One Desktop to the Left=Meta+Ctrl+Shift+Left,Meta+Ctrl+Shift+Left,Window one desktop to the left
+Window One Desktop to the Right=Meta+Ctrl+Shift+Right,Meta+Ctrl+Shift+Right,Window one desktop to the right
+Window One Screen Down=none,,Move window one screen down
+Window One Screen Up=none,,Move window one screen up
+Window One Screen to the Left=none,,Move Window One Screen to the Left
+Window One Screen to the Right=none,,Move Window One Screen to the Right
+Window Operations Menu=Alt+Space,Alt+F3,Window operations menu
+Window Pack Down=none,,Move window down
+Window Pack Left=none,,Move window left
+Window Pack Right=none,,Move window right
+Window Pack Up=none,,Move window up
+Window Quick Tile Bottom=Meta+Alt+Down,Meta+Down,Quick tile window to the bottom
+Window Quick Tile Bottom Left=none,,Quick Tile Window to the Bottom Left
+Window Quick Tile Bottom Right=none,,Quick Tile Window to the Bottom Right
+Window Quick Tile Left=Meta+Left,Meta+Left,Quick tile window to the left
+Window Quick Tile Right=Meta+Right,Meta+Right,Quick tile window to the right
+Window Quick Tile Top=Meta+Alt+Up,Meta+Up,Quick tile window to the top
+Window Quick Tile Top Left=none,,Quick Tile Window to the Top Left
+Window Quick Tile Top Right=none,,Quick Tile Window to the Top Right
+Window Raise=none,,Raise window
+Window Resize=Meta+R,,Resize window
+Window Shade=Meta+Y,,Shade window
+Window Shrink Horizontal=none,,Shrink window horizontally
+Window Shrink Vertical=none,,Shrink window vertically
+Window to Desktop 1=none,,Window to desktop 1
+Window to Desktop 10=none,,Window to desktop 10
+Window to Desktop 11=none,,Window to desktop 11
+Window to Desktop 12=none,,Window to desktop 12
+Window to Desktop 13=none,,Window to desktop 13
+Window to Desktop 14=none,,Window to desktop 14
+Window to Desktop 15=none,,Window to desktop 15
+Window to Desktop 16=none,,Window to desktop 16
+Window to Desktop 17=none,,Window to desktop 17
+Window to Desktop 18=none,,Window to desktop 18
+Window to Desktop 19=none,,Window to desktop 19
+Window to Desktop 2=none,,Window to desktop 2
+Window to Desktop 20=none,,Window to desktop 20
+Window to Desktop 3=none,,Window to desktop 3
+Window to Desktop 4=none,,Window to desktop 4
+Window to Desktop 5=none,,Window to desktop 5
+Window to Desktop 6=none,,Window to desktop 6
+Window to Desktop 7=none,,Window to desktop 7
+Window to Desktop 8=none,,Window to desktop 8
+Window to Desktop 9=none,,Window to desktop 9
+Window to Next Desktop=none,,Window to next desktop
+Window to Next Screen=Meta+Shift+Right,Meta+Shift+Right,Move window to next screen
+Window to Previous Desktop=none,,Window to previous desktop
+Window to Previous Screen=Meta+Shift+Left,Meta+Shift+Left,Move window to previous screen
+Window to Screen 0=none,,Move window to screen 0
+Window to Screen 1=none,,Move window to screen 1
+Window to Screen 2=none,,Move window to screen 2
+Window to Screen 3=none,,Move window to screen 3
+Window to Screen 4=none,,Move window to screen 4
+Window to Screen 5=none,,Move window to screen 5
+Window to Screen 6=none,,Move window to screen 6
+Window to Screen 7=none,,Move window to screen 7
+_k_friendly_name=KWin
+disableInputCapture=Meta+Shift+Esc,Meta+Shift+Esc,Disable active input capture
+view_actual_size=Meta+0,Meta+0,Zoom to actual size
+view_zoom_in=Meta++\tMeta+=,Meta++\tMeta+=,Zoom in
+view_zoom_out=Meta+-,Meta+-,Zoom out
+
+[mediacontrol]
+_k_friendly_name=Media Controller
+mediavolumedown=none,,Media volume down
+mediavolumeup=none,,Media volume up
+nextmedia=Media Next,Media Next,Media playback next
+pausemedia=Media Pause,Media Pause,Pause media playback
+playmedia=none,,Play media playback
+playpausemedia=Media Play,Media Play,Play/Pause media playback
+previousmedia=Media Previous,Media Previous,Media playback previous
+stopmedia=Media Stop,Media Stop,Stop media playback
+
+[org_kde_powerdevil]
+Decrease Keyboard Brightness=Keyboard Brightness Down,Keyboard Brightness Down,Decrease Keyboard Brightness
+Decrease Screen Brightness=Monitor Brightness Down,Monitor Brightness Down,Decrease Screen Brightness
+Decrease Screen Brightness Small=Shift+Monitor Brightness Down,Shift+Monitor Brightness Down,Decrease Screen Brightness by 1%
+Hibernate=Hibernate,Hibernate,Hibernate
+Increase Keyboard Brightness=Keyboard Brightness Up,Keyboard Brightness Up,Increase Keyboard Brightness
+Increase Screen Brightness=Monitor Brightness Up,Monitor Brightness Up,Increase Screen Brightness
+Increase Screen Brightness Small=Shift+Monitor Brightness Up,Shift+Monitor Brightness Up,Increase Screen Brightness by 1%
+PowerDown=Power Down,Power Down,Power Down
+PowerOff=Power Off,Power Off,Power Off
+Sleep=Sleep,Sleep,Suspend
+Toggle Keyboard Backlight=Keyboard Light On/Off,Keyboard Light On/Off,Toggle Keyboard Backlight
+Turn Off Screen=none,none,Turn Off Screen
+_k_friendly_name=Power Management
+powerProfile=Battery,Battery\tMeta+B,Switch Power Profile
+
+[plasmashell]
+_k_friendly_name=plasmashell
+activate application launcher=Alt+F1,Meta\tAlt+F1,Activate application launcher
+activate task manager entry 1=Meta+1,Meta+1,Activate task manager entry 1
+activate task manager entry 10=none,,Activate task manager entry 10
+activate task manager entry 2=Meta+2,Meta+2,Activate task manager entry 2
+activate task manager entry 3=Meta+3,Meta+3,Activate task manager entry 3
+activate task manager entry 4=Meta+4,Meta+4,Activate task manager entry 4
+activate task manager entry 5=Meta+5,Meta+5,Activate task manager entry 5
+activate task manager entry 6=Meta+6,Meta+6,Activate task manager entry 6
+activate task manager entry 7=Meta+7,Meta+7,Activate task manager entry 7
+activate task manager entry 8=Meta+8,Meta+8,Activate task manager entry 8
+activate task manager entry 9=Meta+9,Meta+9,Activate task manager entry 9
+cycle-panels=Meta+Alt+P,Meta+Alt+P,Move keyboard focus between panels
+manage activities=none,Meta+Q,Show activity switcher
+next activity=none,none,Walk through activities
+previous activity=Meta+Shift+A,none,Walk through activities (Reverse)
+show dashboard=none,Ctrl+F12,Show desktop
+stop current activity=none,Meta+S,Stop current activity
+switch to next activity=none,,Switch to next activity
+switch to previous activity=none,,Switch to previous activity
+
+[services][org.kde.dolphin.desktop]
+_launch=none
+
+[services][org.kde.konsole.desktop]
+_launch=none
+
+[services][org.kde.krunner.desktop]
+_launch=none
+
+[services][org.kde.kwrite.desktop]
+_launch=Alt+Shift+E
+
+[services][org.kde.plasma-systemmonitor.desktop]
+_launch=none
+
+[services][org.kde.plasma.emojier.desktop]
+_launch=none
+
+[services][org.kde.spectacle.desktop]
+ActiveWindowScreenShot=none
+RecordRegion=none
+RectangularRegionScreenShot=none
+_launch=none
+
+[services][org.wildos.files.desktop]
+_launch=Alt+Shift+F
+
+[services][org.wildos.screenshot.desktop]
+ActiveWindow=Meta+Print
+FullScreen=Print
+_launch=Meta+Shift+S\tAlt+Print
+
+[services][org.wildos.security.desktop]
+_launch=Ctrl+Alt+Del
+
+[services][org.wildos.settings.desktop]
+_launch=Alt+Shift+S
+
+[services][org.wildos.terminal.desktop]
+_launch=Alt+Shift+A
+
+[services][systemsettings.desktop]
+_launch=none
+
+[wildos-access]
+_k_friendly_name=Accessibility
+high-contrast=Meta+Alt+H,Meta+Alt+H,Turn high contrast on or off
+on-screen-keyboard=Meta+Ctrl+O,Meta+Ctrl+O,Show or hide the on-screen keyboard
